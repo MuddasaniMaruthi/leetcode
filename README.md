@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
 | [0525-contiguous-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0041-first-missing-positive) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0525-contiguous-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0525-contiguous-array) |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0930-binary-subarrays-with-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 ## Quickselect
 |  |
 | ------- |
@@ -283,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Merge Sort
@@ -317,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -330,4 +336,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0503-next-greater-element-ii) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
+## Bucket Sort
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->

@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2256-minimum-average-difference](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2256-minimum-average-difference) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Quickselect
 |  |
 | ------- |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Stack
 |  |

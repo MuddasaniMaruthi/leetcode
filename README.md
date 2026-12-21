@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2233-maximum-product-after-k-increments](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2256-minimum-average-difference](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2256-minimum-average-difference) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2233-maximum-product-after-k-increments](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 ## Quickselect
 |  |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
+| [2233-maximum-product-after-k-increments](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Stack
 |  |

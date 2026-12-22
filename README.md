@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -292,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
+| [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2233-maximum-product-after-k-increments) |
@@ -320,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [2208-minimum-operations-to-halve-array-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2233-maximum-product-after-k-increments](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |

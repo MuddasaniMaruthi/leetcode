@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3370-smallest-number-with-all-set-bits](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3066-minimum-operations-to-exceed-threshold-value-ii](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3066-minimum-operations-to-exceed-threshold-value-ii) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -381,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2284-sender-with-largest-word-count](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2284-sender-with-largest-word-count) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/MuddasaniMaruthi/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |

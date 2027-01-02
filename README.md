@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0733-flood-fill) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0930-binary-subarrays-with-sum) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
@@ -442,6 +445,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0695-max-area-of-island](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0733-flood-fill) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Union-Find
@@ -450,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0695-max-area-of-island) |
 | [1971-find-if-path-exists-in-graph](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Graph Theory

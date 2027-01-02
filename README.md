@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1338-reduce-array-size-to-the-half) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2284-sender-with-largest-word-count](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2284-sender-with-largest-word-count) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0692-top-k-frequent-words](https://github.com/MuddasaniMaruthi/leetcode/tree/master/0692-top-k-frequent-words) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MuddasaniMaruthi/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
